@@ -328,6 +328,7 @@ The Awesome Cloud Security project is from the T Wiki cloud security knowledge b
 * 检测多云环境中存在 dangling DNS 记录的工具 findmytakeover [地址](https://github.com/anirudhbiyani/findmytakeover) ![GitHub stars](https://img.shields.io/github/stars/anirudhbiyani/findmytakeover)
 * Route53/CloudFront 漏洞评估工具 [地址](https://github.com/prevade/cloudjack) ![GitHub stars](https://img.shields.io/github/stars/prevade/cloudjack)
 * CloudTrail 日志分析 IAM 权限工具 Cloudtrail2IAM [地址](https://github.com/carlospolop/Cloudtrail2IAM) ![GitHub stars](https://img.shields.io/github/stars/carlospolop/Cloudtrail2IAM)
+* AWS IPv4/IPv6 CIDR 范围与服务查询 MCP 工具 aws-ip-ranges-cloud-security-mcp [地址](https://github.com/theluckystrike/aws-ip-ranges-cloud-security-mcp) ![GitHub stars](https://img.shields.io/github/stars/theluckystrike/aws-ip-ranges-cloud-security-mcp)
 
 **Azure**
 
