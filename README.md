@@ -574,3 +574,4 @@ The Awesome Cloud Security project is from the T Wiki cloud security knowledge b
 <div align=center><img src="https://api.star-history.com/svg?repos=teamssix/awesome-cloud-security&type=Timeline" div align=center/></div>
 
 师傅都看到这了，还不点个 Star :star2: 再走吗 ~
+- [oleg-x402-tools](https://x402.fored.id) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and x402 v2 gateway providing 342 routes / 679 MCP tools for DNS/TLS, X.509, HTTP security headers, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain verification.
