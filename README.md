@@ -312,6 +312,8 @@ The Awesome Cloud Security project is from the T Wiki cloud security knowledge b
 * 云资产管理工具 cloudTools [地址](https://github.com/dark-kingA/cloudTools) ![GitHub stars](https://img.shields.io/github/stars/dark-kingA/cloudTools) `由「弱鸡」师傅补充，感谢支持`
 * 云服务枚举工具 cloud service enum [地址](https://github.com/NotSoSecure/cloud-service-enum) ![GitHub stars](https://img.shields.io/github/stars/NotSoSecure/cloud-service-enum)
 
+
+* Schema 感知的云日志密钥扫描、SpecterQL 查询与 CloudTrail/K8s 爆炸半径分析工具（~35 MiB 恒定内存） LogSpecter [地址](https://github.com/Jeffy123-zhu/logspecter) ![GitHub stars](https://img.shields.io/github/stars/Jeffy123-zhu/logspecter)
 **AWS**
 
 * 在线搜索公开的存储桶 buckets.grayhatwarfare.com [地址](https://buckets.grayhatwarfare.com/)
